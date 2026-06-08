@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mövenpick Hotels & Resorts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        
+        <section id="main-screen" class="screen active">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hotel View" class="main-image">
+            
+            <div class="info-box">
+                <b>Welcome to Na Jomtien Beach, home of Mövenpick Siam Hotel Na Jomtien Pattaya.</b>
+            </div>
+            
+            <div class="info-box">
+                Mövenpick Siam Hotel Na Jomtien Pattaya offers a luxury beachfront escape just minutes from the city. With 262 elegant rooms, world-class service, and full resort facilities, it’s the perfect destination for families and couples.
+            </div>
+            
+            <button class="btn-large" onclick="navigate('services-screen')">View services</button>
+        </section>
+
+        <section id="services-screen" class="screen">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            
+            <div class="services-list">
+                <div class="service-item">
+                    <h2 class="service-title">BBQ Dinner</h2>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="BBQ Dinner">
+                        <div class="service-desc">
+                            <p>Dinner overlooking the beautiful sea from the restaurant's panoramic window</p>
+                            <div class="buy-row">
+                                <button class="btn-buy" onclick="navigate('form-screen')">Buy</button>
+                                <span class="price">Price:2500</span>
+                            </div>
+                            <button class="btn-go" onclick="navigate('dinner-screen')">go to the service</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <h2 class="service-title">SPA Relax</h2>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="SPA Relax">
+                        <div class="service-desc">
+                            <p>Spa treatments in a separate building and in your own room</p>
+                            <div class="buy-row">
+                                <button class="btn-buy" onclick="navigate('form-screen')">Buy</button>
+                                <span class="price">Price:2950</span>
+                            </div>
+                            <button class="btn-go" onclick="navigate('spa-screen')">go to the service</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <h2 class="service-title">Airport Transfer</h2>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1533558701576-23c65e0272fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Transfer">
+                        <div class="service-desc">
+                            <p>After the plane arrives, a car will meet you and take you to the hotel.</p>
+                            <div class="buy-row">
+                                <button class="btn-buy" onclick="navigate('form-screen')">Buy</button>
+                                <span class="price">Price:1500</span>
+                            </div>
+                            <button class="btn-go" onclick="navigate('transfer-screen')">go to the service</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <h2 class="service-title">Kids Club</h2>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Kids Club">
+                        <div class="service-desc">
+                            <p>You can leave your children safe in the hands of a specialist.</p>
+                            <div class="buy-row">
+                                <button class="btn-buy" onclick="navigate('form-screen')">Buy</button>
+                                <span class="price">Price:2000</span>
+                            </div>
+                            <button class="btn-go" onclick="navigate('kids-screen')">go to the service</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="spa-screen" class="screen">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            <div class="detail-header">
+                <h2>Spa Relax</h2>
+                <button class="btn-back" onclick="navigate('services-screen')">Back</button>
+            </div>
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Spa" class="detail-image">
+            <div class="detail-text">
+                This sophisticated all-inclusive resort on the Mediterranean coast is spread across four buildings.<br><br>
+                Bright rooms with balconies feature satellite TV, free Wi-Fi, and minibars. Suites feature living areas and Jacuzzi's. Room service is available.<br><br>
+                Guests can enjoy indoor and outdoor pools (some with watersides), a nightclub, a games area, and a beach with a variety of water sports. The hotel also features a gym and a spa with a Jacuzzi. Regular entertainment is offered. Parking is free.
+            </div>
+        </section>
+
+        <section id="transfer-screen" class="screen">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            <div class="detail-header">
+                <h2>Airport Transfer</h2>
+                <button class="btn-back" onclick="navigate('services-screen')">Back</button>
+            </div>
+            <img src="https://images.unsplash.com/photo-1533558701576-23c65e0272fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Transfer" class="detail-image">
+            <div class="detail-text">
+                Main transfer options in Turkey:<br>
+                Private: travel in a car, minivan (such as a Mercedes Vito), or minibus exclusively for your group. Ideal for families and large groups.<br><br>
+                Group (shuttle): travel in a shared minibus with other tourists. This is the most budget-friendly option, but stops at other hotels along the way are possible.<br><br>
+                VIP transfer: rent a premium car or a private, superior minibus with an extended service package.
+            </div>
+        </section>
+
+        <section id="dinner-screen" class="screen">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            <div class="detail-header">
+                <h2>BBQ Dinner</h2>
+                <button class="btn-back" onclick="navigate('services-screen')">Back</button>
+            </div>
+            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="BBQ" class="detail-image">
+            <div class="detail-text">
+                <h3>more</h3>
+                The seaside dinner menu includes:<br>
+                1. Side dish (optional) with oysters.<br>
+                2. Sushi set<br>
+                3. Angus burger<br>
+                And many other dishes.<br><br>
+                Dish 1 costs 250 Turkish Lira.<br>
+                Dish 2 costs 500 Turkish Lira.<br>
+                Dish 3 costs 400 Turkish Lira.<br>
+                For other prices, please contact the restaurant.
+            </div>
+        </section>
+
+        <section id="kids-screen" class="screen">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            <div class="detail-header">
+                <h2>Kids Club</h2>
+                <button class="btn-back" onclick="navigate('services-screen')">Back</button>
+            </div>
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kids Club" class="detail-image">
+            <div class="detail-text">
+                The kids' clubs at the Mövenpick Siam Hotel are fully - fledged entertainment centers with professional entertainers, swimming pools, water parks, creative workshops, and a mini-disco. Most hotels offer clubs for children by age, from baby to teen.
+            </div>
+        </section>
+
+        <section id="form-screen" class="screen">
+            <div class="logo-area">
+                <h1>MÖVENPICK</h1>
+                <p>HOTELS & RESORTS</p>
+            </div>
+            
+            <form class="request-form" id="bookingForm" onsubmit="submitForm(event)">
+                <label>Your name</label>
+                <input type="text" required>
+                
+                <label>Your room number is</label>
+                <input type="text" required>
+                
+                <label>Phone number</label>
+                <div class="phone-input">
+                    <span>+66</span>
+                    <input type="tel" required>
+                </div>
+                
+                <label>Guests</label>
+                <input type="number" min="1" required>
+                
+                <label>Comment</label>
+                <textarea rows="3" placeholder="show more"></textarea>
+                
+                <button type="submit" class="btn-submit">Leave a request</button>
+                <button type="button" class="btn-back-form" onclick="navigate('services-screen')">Cancel</button>
+            </form>
+        </section>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
